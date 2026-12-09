@@ -32,7 +32,7 @@ if api_key:
 
     llm = ChatGroq(
         groq_api_key=api_key,
-        model_name="llama-3.3-70b-versatile"
+        model_name="mistral-large-4"
     )
 
     # Session ID
